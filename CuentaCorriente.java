@@ -9,6 +9,6 @@ public class CuentaCorriente extends Cuenta {
     }
 
     public void aplicarComision() {
-        saldo = saldo - comision;
+        setSaldo(getSaldo() - comision);
     }
 }
